@@ -25,7 +25,7 @@
 
 ### What I'm building
 
-Most of my work is pinned below. One that isn't, since the repo is private:
+
 
 | Project | What it does | Stack |
 | --- | --- | --- |
