@@ -1,7 +1,7 @@
 <h1 align="center">Nodshley Marcelin</h1>
 
 <p align="center">
-  Software Engineering student at the University of Ottawa. I build products that ship, not demos that sit.
+  Software Engineering student at the University of Ottawa.
 </p>
 
 <p align="center">
