@@ -30,7 +30,7 @@
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [**AllStreamsTools**](https://allstreamstools.com) | A toolkit for streamers: overlays, alerts, and stream utilities in one place | TypeScript, Next.js |
-| [**Chapelle Connect**](https://chapelleconnect.vercel.app) | Full bilingual platform for RCCG CDLR: a Flutter mobile app and a TypeScript web app | Flutter, TypeScript, Supabase |
+
 
 
 ---
